@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <title>Frotas Disponíveis</title>
+</head>
+<body>
+    <h1>Frotas Disponíveis</h1>
+    <% dados.forEach(item => { %>
+        <div style="border:1px solid #ccc; margin:10px; padding:10px;">
+            <h3><%= item.nome %></h3>
+            <p>Capacidade: <%= item.capacidade %> | Horário: <%= item.horario %></p>
+            <p><%= item.detalhes %></p>
+        </div>
+    <% }) %>
+    <a href="/">Voltar</a>
+</body>
+</html>

@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <title>Auditoria de Vias</title>
+    <meta charset="UTF-8">
+</head>
+<body>
+    <h1>Auditoria de Vias</h1>
+    <% dados.forEach(item => { %>
+        <div style="margin-bottom: 20px;">
+            <h3><%= item.local %></h3>
+            <p style="color:green;">+ Pontos Fortes: <%= item.positivo %></p>
+            <p style="color:red;">- Gargalos: <%= item.negativo %></p>
+        </div>
+    <% }) %>
+    <a href="/">Voltar</a>
+</body>
+</html>

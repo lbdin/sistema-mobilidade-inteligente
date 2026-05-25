@@ -1,0 +1,8 @@
+[
+  {"nome": "Hub Elétrico Central", "endereco": "Av. Paulista, 100", "descricao": "Recarga rápida para carros e motos."},
+  {"nome": "Bicicletário Estação Sé", "endereco": "Praça da Sé, s/n", "descricao": "Seguro e monitorado 24h."},
+  {"nome": "Eco-Hub de Carona", "endereco": "Rua Augusta, 500", "descricao": "Ponto oficial de encontro para caronas."},
+  {"nome": "Estação Solar Pinheiros", "endereco": "Rua dos Pinheiros, 800", "descricao": "Recarga de bikes e patinetes via energia solar."},
+  {"nome": "Hub Leste", "endereco": "Av. Itaquera, 2000", "descricao": "Espaço para caronas e recarga elétrica."},
+  {"nome": "Bicicletário Faria Lima", "endereco": "Av. Faria Lima, 1200", "descricao": "Capacidade para 100 bicicletas."}
+]

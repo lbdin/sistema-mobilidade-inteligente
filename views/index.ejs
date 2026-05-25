@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mobilidade Inteligente</title>
+</head>
+<body>
+    <h1>Mobilidade Inteligente</h1>
+    <form action="/calcular-impacto" method="POST">
+        <input type="text" name="nome" placeholder="Nome" required>
+        <input type="number" name="distancia" placeholder="Distância (km)" required>
+        <select name="veiculo">
+            <option value="Gasolina">Gasolina</option>
+            <option value="Eletrico">Elétrico</option>
+            <option value="Bicicleta">Bicicleta</option>
+        </select>
+        <button type="submit">Calcular</button>
+    </form>
+</body>
+</html>

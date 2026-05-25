@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <title> Pontos de Recarga </title>
+    <meta charset="UTF-8">
+</head>
+<body>
+    <h1>Hubs de Recarga</h1>
+    <% dados.forEach(item => { %>
+        <div>
+            <h3><%= item.nome %></h3>
+            <p><strong>Endereço:</strong> <%= item.endereco %></p>
+            <p><%= item.descricao %></p>
+        </div>
+    <% }) %>
+    <a href="/">Voltar</a>
+</body>
+</html>

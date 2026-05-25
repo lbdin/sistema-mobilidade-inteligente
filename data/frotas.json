@@ -1,0 +1,8 @@
+[
+  {"nome": "Metrô Linha 4", "capacidade": "1000 pessoas", "horario": "04:40 - 00:00", "detalhes": "Acessibilidade total e alta frequência."},
+  {"nome": "Ciclofaixa de Lazer", "capacidade": "Ilimitada", "horario": "Domingos e Feriados", "detalhes": "Via exclusiva para bicicletas."},
+  {"nome": "Ônibus Elétrico Circular", "capacidade": "80 pessoas", "horario": "24 horas", "detalhes": "Frota sustentável com ar-condicionado."},
+  {"nome": "VLT Centro", "capacidade": "200 pessoas", "horario": "05:00 - 23:00", "detalhes": "Conexão rápida no centro histórico."},
+  {"nome": "Bicicletas Compartilhadas", "capacidade": "50 bikes", "horario": "06:00 - 22:00", "detalhes": "Estações espalhadas em todo o bairro."},
+  {"nome": "Trem Expresso", "capacidade": "2000 pessoas", "horario": "04:00 - 01:00", "detalhes": "Conexão direta entre regiões metropolitanas."}
+]

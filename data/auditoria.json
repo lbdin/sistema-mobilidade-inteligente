@@ -1,0 +1,8 @@
+[
+  {"local": "Terminal Bandeira", "positivo": "Fluxo constante", "negativo": "Necessita de manutenção no pavimento"},
+  {"local": "Via Expressa Sul", "positivo": "Grande capacidade de escoamento", "negativo": "Gargalo crônico em horários de pico"},
+  {"local": "Estação Central", "positivo": "Acessibilidade universal impecável", "negativo": "Superlotação matinal"},
+  {"local": "Corredor Norte", "positivo": "Sinalização moderna", "negativo": "Iluminação deficiente à noite"},
+  {"local": "Terminal Oeste", "positivo": "Integração multimodal", "negativo": "Falta de áreas de espera cobertas"},
+  {"local": "Ponte da Esperança", "positivo": "Ciclovia conectada", "negativo": "Degradação da estrutura lateral"}
+]
